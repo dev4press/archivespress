@@ -2,8 +2,8 @@
 Contributors: GDragoN
 Donate link: https://buymeacoffee.com/millan
 Tags: archives, navigation, index, blocks, elementor
-Stable tag: 4.0
-Requires at least: 6.7
+Stable tag: 4.1
+Requires at least: 6.8
 Tested up to: 7.2
 Requires PHP: 8.1
 License: GPLv3 or later
@@ -51,7 +51,7 @@ Shortcode attributes control the data, layout, and styling. For available attrib
 
 == Installation ==
 = Requirements =
-* WordPress 6.7 or newer
+* WordPress 6.9 or newer
 * PHP 8.1 or newer
 
 = Installation =
@@ -79,6 +79,10 @@ Indexes count published posts without passwords for the selected post type. Make
 Yes. Each index has count options, and the authors index can display avatars. Use the relevant block or widget controls, or configure the shortcode attributes.
 
 == Changelog ==
+= Version: 4.1 / December 30, 2026 =
+* Edit: updated blocks packages dependencies to WP 6.7
+* Fix: updated dependencies to address security advisories
+
 = Version: 4.0 / November 8, 2026 =
 * New: support for `Elementor` 3.1+
 * New: elementor widget: for dates indexes
@@ -107,13 +111,12 @@ Yes. Each index has count options, and the authors index can display avatars. Us
 * Fix: minor issue with duplicated directives for multi block
 * Fix: block dependencies causing blocks to not load
 
-= Version: 3.2 / March 2, 2024 =
-* New: updated plugin system requirements
-* Edit: built with the updated core libraries
-
 Full changelog: [ArchivesPress Changelog](https://www.dev4press.com/plugins/archivespress/changelog/)
 
 == Upgrade Notice ==
+= 4.1 =
+Various improvements and updates.
+
 = 4.0 =
 Requires PHP 8.1 or newer. Adds Elementor widgets and fixes several issues. Improves build process.
 
@@ -121,9 +124,6 @@ Requires PHP 8.1 or newer. Adds Elementor widgets and fixes several issues. Impr
 Block source format updated. Various improvements and updates.
 
 = 3.3 =
-Various improvements and updates.
-
-= 3.2 =
 Various improvements and updates.
 
 == Screenshots ==

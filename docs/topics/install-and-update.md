@@ -7,7 +7,7 @@
 <!-- seo-description: Install and update ArchivesPress on your WordPress site. -->
 <!-- seo-keywords: archivespress,install,update -->
 
-This guide describes ArchivesPress 4.0, which requires WordPress 6.7 or newer and PHP 8.1 or newer. Elementor 3.1 or newer is required only for its widgets. Check the package version before installing or updating.
+This guide describes ArchivesPress 4.1, which requires WordPress 6.7 or newer and PHP 8.1 or newer. Elementor 3.1 or newer is required only for its widgets. Check the package version before installing or updating.
 
 You need a WordPress account with permission to install and update plugins. Make a current backup of your site before installing or updating.
 

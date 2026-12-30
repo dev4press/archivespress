@@ -2,6 +2,11 @@
 
 ## Changelog
 
+### Version: 4.1 / December 30, 2026
+
+* **edit** updated blocks packages dependencies to WP 6.8
+* **fix** updated dependencies to address security advisories
+
 ### Version: 4.0 / November 8, 2026
 
 * **new** support for `Elementor` 3.1+
@@ -22,8 +27,3 @@
 
 * **edit** updated various dependencies
 * **edit** updated blocks packages dependencies to WP 6.7
-
-### Version: 3.4 / July 19, 2026
-
-* **edit** updated blocks to API version 3
-* **edit** updated blocks packages dependencies to WP 6.4
