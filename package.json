@@ -1,34 +1,61 @@
 {
-	"name": "archivespress",
-	"version": "4.0.0",
-	"description": "WordPress plugin for generating archives indexes using shortcodes and blocks.",
-	"author": "Milan Petrovic",
-	"license": "GPL-3.0-or-later",
-	"main": "build/index.js",
-	"scripts": {
-		"build": "wp-scripts build",
-		"format:js": "wp-scripts format-js",
-		"i18n:pot": "npm run build && wp i18n make-pot . archivespress.pot --include=archivespress.php,core,src,build --exclude=vendor,node_modules,tests --domain=archivespress",
-		"lint:css": "wp-scripts lint-style",
-		"lint:js": "wp-scripts lint-js",
-		"start": "wp-scripts start",
-		"packages-update": "wp-scripts packages-update"
-	},
-	"dependencies": {
-		"@wordpress/block-editor": "^14.3.16",
-		"@wordpress/blocks": "^13.8.6",
-		"@wordpress/components": "^28.8.12",
-		"@wordpress/data": "^10.8.4",
-		"@wordpress/editor": "^14.8.19",
-		"@wordpress/element": "^6.8.1",
-		"@wordpress/i18n": "^5.8.2",
-		"@wordpress/icons": "^10.8.2",
-		"@wordpress/server-side-render": "^5.8.12",
-		"classnames": "^2.3.2",
-		"lodash": "^4.18.0"
-	},
-	"devDependencies": {
-		"@wordpress/scripts": "^30.0.6",
-		"sass": "^1.103.1"
-	}
+  "name": "archivespress",
+  "version": "4.1.0",
+  "description": "WordPress plugin for generating archives indexes using shortcodes and blocks.",
+  "author": "Milan Petrovic",
+  "license": "GPL-3.0-or-later",
+  "main": "build/index.js",
+  "scripts": {
+    "deploy": "node scripts/deploy.mjs",
+    "build": "wp-scripts build",
+    "format:js": "wp-scripts format",
+    "i18n:pot": "npm run build && wp i18n make-pot . archivespress.pot --include=archivespress.php,core,src,build --exclude=vendor,node_modules,tests --domain=archivespress",
+    "lint:css": "wp-scripts lint-style",
+    "lint:js": "wp-scripts lint-js",
+    "start": "wp-scripts start",
+    "packages-update": "wp-scripts packages-update"
+  },
+  "dependencies": {
+    "@wordpress/block-editor": "14.14.6",
+    "@wordpress/blocks": "14.8.2",
+    "@wordpress/components": "29.5.4",
+    "@wordpress/data": "10.19.2",
+    "@wordpress/editor": "14.19.8",
+    "@wordpress/element": "6.19.1",
+    "@wordpress/i18n": "5.19.1",
+    "@wordpress/icons": "10.19.1",
+    "@wordpress/server-side-render": "5.19.4",
+    "classnames": "^2.3.2",
+    "lodash": "^4.18.0"
+  },
+  "devDependencies": {
+    "@wordpress/scripts": "30.12.1",
+    "sass": "^1.103.1"
+  },
+  "overrides": {
+    "@babel/runtime@<7.26.10": "^7.26.10",
+    "uuid@^9.0.1": "^11.1.1",
+    "@wordpress/scripts": {
+      "@babel/core": "7.29.7",
+      "adm-zip": "^0.6.3",
+      "markdownlint-cli": "^0.50.1"
+    },
+    "copy-webpack-plugin": {
+      "serialize-javascript": "^7.1.3"
+    },
+    "sockjs": {
+      "uuid": "^11.1.1",
+      "websocket-driver": "^0.8.3"
+    },
+    "micromark-extension-math": {
+      "katex": "^0.19.5"
+    },
+    "svgo": {
+      "css-select": "^7.0.0",
+      "css-what": "^8.1.0"
+    },
+    "css-select@^7.0.0": {
+      "domutils": "^4.1.2"
+    }
+  }
 }
